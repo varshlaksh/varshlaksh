@@ -30,4 +30,4 @@ I'm a 2026 CSE graduate working in full-stack AI engineering. I like building pr
 
 ## Connect
 
-[GitHub](https://github.com/varshlaksh) · [Explore all repositories](https://github.com/varshlaksh?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/lakshyavarshney/) · [GitHub](https://github.com/varshlaksh) · [Explore all repositories](https://github.com/varshlaksh?tab=repositories)
