@@ -4,7 +4,7 @@
 
 I build AI tools and web applications end to end, from retrieval and APIs to data models and usable interfaces. I care about grounding AI answers in evidence and making the surrounding software reliable.
 
-<a href="https://github.com/varshlaksh?tab=overview&from=2026-12-01&to=2026-12-31">
+<a href="https://github.com/varshlaksh">
   <img src="https://streak-stats.demolab.com?user=varshlaksh&theme=dark&hide_border=true" alt="Lakshya Varshney GitHub contribution streak" />
 </a>
 
