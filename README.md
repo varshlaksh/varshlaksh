@@ -8,8 +8,6 @@ I build AI tools and web applications end to end, from retrieval and APIs to dat
 
 - **Multi-Agent PDF Analysis System** — A Streamlit app that routes questions, summaries, and cross-document comparisons to specialized agents. It uses local embeddings and ChromaDB for retrieval, then shows document and page citations alongside its answers. [Code →](https://github.com/varshlaksh/Multi-Agent-Reasoning-System)
 
-- **Hiring Agent** — A resume analysis pipeline that extracts structured information from PDFs, adds GitHub project signals, and produces an evidence-backed scoring report. It supports local Ollama models and Google Gemini. [Code →](https://github.com/varshlaksh/Hiring-agent-ai)
-
 - **[The Gana Gallery](https://www.ganagallery.shop/)** — A handcrafted home decor storefront built with Next.js, TypeScript, Supabase, and Razorpay. My work covers backend APIs, database and auth, and payment flows; the project also includes a customer storefront and admin tools. [Code →](https://github.com/varshlaksh/GLE)
 
 - **1Fi Marketplace** — A mobile-first marketplace assignment with product search, variant-aware prices, an EMI selector, and a mock checkout. Built with Next.js and TypeScript. [Code →](https://github.com/varshlaksh/1Fi-Assignment-Marketplace-)
@@ -21,7 +19,7 @@ I build AI tools and web applications end to end, from retrieval and APIs to dat
 ## Technologies I work with
 
 **Languages:** Python, TypeScript, JavaScript, SQL  
-**AI:** LLM applications, RAG, embeddings, agent workflows, ChromaDB, Ollama, Gemini, Groq  
+**AI:** LLM applications, RAG, embeddings, agent workflows, ChromaDB, Groq  
 **Backend and data:** FastAPI, Node.js, Express, PostgreSQL, Supabase, MongoDB, Prisma  
 **Frontend:** React, Next.js, Streamlit, Tailwind CSS  
 **Tools:** Git, Docker
