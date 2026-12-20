@@ -4,6 +4,10 @@
 
 I build AI tools and web applications end to end, from retrieval and APIs to data models and usable interfaces. I care about grounding AI answers in evidence and making the surrounding software reliable.
 
+<a href="https://github.com/varshlaksh?tab=overview&from=2026-12-01&to=2026-12-31">
+  <img src="https://streak-stats.demolab.com?user=varshlaksh&theme=dark&hide_border=true" alt="Lakshya Varshney GitHub contribution streak" />
+</a>
+
 ## Selected work
 
 - **Multi-Agent PDF Analysis System** — A Streamlit app that routes questions, summaries, and cross-document comparisons to specialized agents. It uses local embeddings and ChromaDB for retrieval, then shows document and page citations alongside its answers. [Code →](https://github.com/varshlaksh/Multi-Agent-Reasoning-System)
